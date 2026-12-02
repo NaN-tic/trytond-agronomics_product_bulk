@@ -363,7 +363,7 @@ class Product(metaclass=PoolMeta):
     @classmethod
     def find_moves(cls, products):
         Move = Pool().get('stock.move')
-        for sub_records in grouped_slice(products):
+        for sub_records in grouped_slice(products, count=1000):
             rows = Move.search([
                     ('product', 'in', list(map(int, sub_records))),
                     ],
