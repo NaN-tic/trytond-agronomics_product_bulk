@@ -61,6 +61,22 @@ class ProductProductPackaging(ModelSQL, ModelView):
     def write(cls, *args):
         super().write(*args)
 
+    def get_rec_name(self, name):
+        parts = []
+        if self.product:
+            parts.append(self.product.rec_name)
+        if self.production_template:
+            parts.append(self.production_template.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('product.rec_name', *clause[1:]),
+            ('production_template.rec_name', *clause[1:]),
+            ]
+
 
 class Template(metaclass=PoolMeta):
     __name__ = 'product.template'
