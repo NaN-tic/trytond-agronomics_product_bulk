@@ -1,0 +1,131 @@
+#
+msgid ""
+msgstr "Content-Type: text/plain; charset=utf-8\n"
+
+msgctxt "field:product.product,bulk_product:"
+msgid "Bulk Product"
+msgstr "Producto a granel"
+
+msgctxt "field:product.product,bulk_quantity:"
+msgid "Bulk Quantity"
+msgstr "Cantidad a granel"
+
+msgctxt "field:product.product,bulk_type:"
+msgid "Bulk"
+msgstr "A granel"
+
+msgctxt "field:product.product,capacity_digits:"
+msgid "Capacity Digits"
+msgstr "Decimales de la capacidad"
+
+msgctxt "field:product.product,capacity_pkg:"
+msgid "Capacity"
+msgstr "Capacidad"
+
+msgctxt "field:product.product,capacity_uom:"
+msgid "Capacity Uom"
+msgstr "Unidad de medida de la capacidad"
+
+msgctxt "field:product.product,netweight:"
+msgid "Net Weight"
+msgstr "Peso neto"
+
+msgctxt "field:product.product,netweight_digits:"
+msgid "Net Weight Digits"
+msgstr "Decimales del peso neto"
+
+msgctxt "field:product.product,netweight_uom:"
+msgid "Net Weight Uom"
+msgstr "Unidad de medida del peso neto"
+
+msgctxt "field:product.product,packaging_products:"
+msgid "Packaging Products"
+msgstr "Productos de envasado"
+
+msgctxt "field:product.product-product.packaging,packaged_product:"
+msgid "Packaged Product"
+msgstr "Producto envasado"
+
+msgctxt "field:product.product-product.packaging,product:"
+msgid "Product"
+msgstr "Producto"
+
+msgctxt "field:product.product-product.packaging,production_template:"
+msgid "Production Template"
+msgstr "Plantilla de producción"
+
+msgctxt "field:product.template,bulk_quantity:"
+msgid "Bulk Quantity"
+msgstr "Cantidad a granel"
+
+msgctxt "field:product.template,bulk_type:"
+msgid "Bulk"
+msgstr "A granel"
+
+msgctxt "field:product.template,packaging:"
+msgid "Packaging"
+msgstr "Envasado"
+
+msgctxt "field:production.template,labeling:"
+msgid "Labeling"
+msgstr "Etiquetado"
+
+msgctxt "field:production.template,packaging:"
+msgid "Packaging"
+msgstr "Envasado"
+
+msgctxt "field:production.template,product_packaging:"
+msgid "Product Packing"
+msgstr "Embalaje del producto"
+
+msgctxt "field:stock.move,bulk_product:"
+msgid "Bulk Product"
+msgstr "Producto a granel"
+
+msgctxt "help:product.product,bulk_quantity:"
+msgid "The amount of bulk stock in the location."
+msgstr "La cantidad de stock a granel en la ubicación."
+
+msgctxt "help:product.template,bulk_quantity:"
+msgid "The amount of bulk stock in the location."
+msgstr "La cantidad de stock a granel en la ubicación."
+
+msgctxt "model:ir.action,name:act_bulk_product_related"
+msgid "Bulk products"
+msgstr "Productos a granel"
+
+msgctxt "model:ir.action,name:act_bulk_product_related_2"
+msgid "Bulk products"
+msgstr "Productos a granel"
+
+msgctxt "model:ir.action,name:act_product_bulk_stock"
+msgid "Bulk Products"
+msgstr "Productos a granel"
+
+msgctxt "model:ir.message,text:mg_bulk_with_moves"
+msgid ""
+"You cannot change the value of bulk type field of product which is "
+"associated to stock moves."
+msgstr ""
+"No puede cambiar el tipo de producto a granel porque el producto tiene "
+"movimientos de existencias asociados."
+
+msgctxt "model:ir.model.button,string:create_packaging_products_button"
+msgid "Create packaging products"
+msgstr "Crear productos envasados"
+
+msgctxt "model:ir.ui.menu,name:menu_product_bulk_stock"
+msgid "Bulk Products"
+msgstr "Productos a granel"
+
+msgctxt "model:product.product-product.packaging,string:"
+msgid "Product - Product Packaging"
+msgstr "Producto - Envase del producto"
+
+msgctxt "view:product.product:"
+msgid "Create packaging products"
+msgstr "Crear productos envasados"
+
+msgctxt "view:product.product:"
+msgid "Packaging Products"
+msgstr "Productos de envasado"
