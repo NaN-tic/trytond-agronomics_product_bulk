@@ -1,0 +1,131 @@
+#
+msgid ""
+msgstr "Content-Type: text/plain; charset=utf-8\n"
+
+msgctxt "field:product.product,bulk_product:"
+msgid "Bulk Product"
+msgstr "Producte a granel"
+
+msgctxt "field:product.product,bulk_quantity:"
+msgid "Bulk Quantity"
+msgstr "Quantitat a granel"
+
+msgctxt "field:product.product,bulk_type:"
+msgid "Bulk"
+msgstr "A granel"
+
+msgctxt "field:product.product,capacity_digits:"
+msgid "Capacity Digits"
+msgstr "Decimals de la capacitat"
+
+msgctxt "field:product.product,capacity_pkg:"
+msgid "Capacity"
+msgstr "Capacitat"
+
+msgctxt "field:product.product,capacity_uom:"
+msgid "Capacity Uom"
+msgstr "Unitat de mesura de la capacitat"
+
+msgctxt "field:product.product,netweight:"
+msgid "Net Weight"
+msgstr "Pes net"
+
+msgctxt "field:product.product,netweight_digits:"
+msgid "Net Weight Digits"
+msgstr "Decimals del pes net"
+
+msgctxt "field:product.product,netweight_uom:"
+msgid "Net Weight Uom"
+msgstr "Unitat de mesura del pes net"
+
+msgctxt "field:product.product,packaging_products:"
+msgid "Packaging Products"
+msgstr "Productes d'envasament"
+
+msgctxt "field:product.product-product.packaging,packaged_product:"
+msgid "Packaged Product"
+msgstr "Producte envasat"
+
+msgctxt "field:product.product-product.packaging,product:"
+msgid "Product"
+msgstr "Producte"
+
+msgctxt "field:product.product-product.packaging,production_template:"
+msgid "Production Template"
+msgstr "Plantilla de producció"
+
+msgctxt "field:product.template,bulk_quantity:"
+msgid "Bulk Quantity"
+msgstr "Quantitat a granel"
+
+msgctxt "field:product.template,bulk_type:"
+msgid "Bulk"
+msgstr "A granel"
+
+msgctxt "field:product.template,packaging:"
+msgid "Packaging"
+msgstr "Envasament"
+
+msgctxt "field:production.template,labeling:"
+msgid "Labeling"
+msgstr "Etiquetatge"
+
+msgctxt "field:production.template,packaging:"
+msgid "Packaging"
+msgstr "Envasament"
+
+msgctxt "field:production.template,product_packaging:"
+msgid "Product Packing"
+msgstr "Embalatge del producte"
+
+msgctxt "field:stock.move,bulk_product:"
+msgid "Bulk Product"
+msgstr "Producte a granel"
+
+msgctxt "help:product.product,bulk_quantity:"
+msgid "The amount of bulk stock in the location."
+msgstr "La quantitat d'estoc a granel en la ubicació."
+
+msgctxt "help:product.template,bulk_quantity:"
+msgid "The amount of bulk stock in the location."
+msgstr "La quantitat d'estoc a granel en la ubicació."
+
+msgctxt "model:ir.action,name:act_bulk_product_related"
+msgid "Bulk products"
+msgstr "Productes a granel"
+
+msgctxt "model:ir.action,name:act_bulk_product_related_2"
+msgid "Bulk products"
+msgstr "Productes a granel"
+
+msgctxt "model:ir.action,name:act_product_bulk_stock"
+msgid "Bulk Products"
+msgstr "Productes a granel"
+
+msgctxt "model:ir.message,text:mg_bulk_with_moves"
+msgid ""
+"You cannot change the value of bulk type field of product which is "
+"associated to stock moves."
+msgstr ""
+"No pots canviar el tipus de producte a granel perquè el producte té "
+"moviments d’estoc associats."
+
+msgctxt "model:ir.model.button,string:create_packaging_products_button"
+msgid "Create packaging products"
+msgstr "Crea productes envasats"
+
+msgctxt "model:ir.ui.menu,name:menu_product_bulk_stock"
+msgid "Bulk Products"
+msgstr "Productes a granel"
+
+msgctxt "model:product.product-product.packaging,string:"
+msgid "Product - Product Packaging"
+msgstr "Producte - Envàs del producte"
+
+msgctxt "view:product.product:"
+msgid "Create packaging products"
+msgstr "Crea productes envasats"
+
+msgctxt "view:product.product:"
+msgid "Packaging Products"
+msgstr "Productes d'envasament"
